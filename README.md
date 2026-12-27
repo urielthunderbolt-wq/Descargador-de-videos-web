@@ -17,12 +17,10 @@
       --danger-hover: #a40e26;
       --success: #1a7f37;
     }
-
     * {
       box-sizing: border-box;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
-
     body {
       margin: 0;
       padding: 24px 16px;
@@ -33,7 +31,6 @@
       align-items: flex-start;
       min-height: 100vh;
     }
-
     .window {
       width: 100%;
       max-width: 700px;
@@ -43,7 +40,6 @@
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
       overflow: hidden;
     }
-
     .titlebar {
       background: #f6f8fa;
       border-bottom: 1px solid var(--border);
@@ -52,13 +48,11 @@
       align-items: center;
       justify-content: space-between;
     }
-
     .titlebar h1 {
       margin: 0;
       font-size: 15px;
       font-weight: 600;
     }
-
     .badge {
       font-size: 11px;
       color: var(--muted);
@@ -66,26 +60,22 @@
       padding: 3px 8px;
       border-radius: 999px;
     }
-
     .content {
       padding: 18px;
       display: flex;
       flex-direction: column;
       gap: 14px;
     }
-
     .row {
       display: flex;
       gap: 8px;
       align-items: center;
     }
-
     label {
       font-size: 13px;
       font-weight: 600;
       color: var(--text);
     }
-
     input[type="url"],
     input[type="text"] {
       flex: 1;
@@ -95,12 +85,10 @@
       font-size: 13px;
       outline: none;
     }
-
     input:focus {
       border-color: var(--accent);
       box-shadow: 0 0 0 2px rgba(9, 105, 218, 0.15);
     }
-
     button {
       padding: 8px 14px;
       font-size: 13px;
@@ -113,36 +101,29 @@
       white-space: nowrap;
       transition: background 0.15s ease;
     }
-
     button:hover:not(:disabled) {
       background: #eaeef2;
     }
-
     button.primary {
       background: var(--accent);
       border-color: var(--accent);
       color: #ffffff;
     }
-
     button.primary:hover:not(:disabled) {
       background: var(--accent-hover);
     }
-
     button.danger {
       background: var(--danger);
       border-color: var(--danger);
       color: #ffffff;
     }
-
     button.danger:hover:not(:disabled) {
       background: var(--danger-hover);
     }
-
     button:disabled {
       opacity: 0.5;
       cursor: not-allowed;
     }
-
     .examples {
       display: flex;
       flex-wrap: wrap;
@@ -151,7 +132,6 @@
       font-size: 12px;
       color: var(--muted);
     }
-
     .chip {
       font-size: 11px;
       padding: 4px 8px;
@@ -160,13 +140,11 @@
       color: var(--accent);
       border: 1px solid #b6e3ff;
     }
-
     .chip:hover {
       background: #b6e3ff;
     }
-
     .listbox {
-      border: 1px solid var(--border);
+    border: 1px solid var(--border);
       border-radius: 6px;
       background: #fafbfc;
       min-height: 110px;
@@ -174,7 +152,6 @@
       overflow-y: auto;
       padding: 4px;
     }
-
     .list-item {
       padding: 8px 10px;
       border-radius: 4px;
@@ -185,24 +162,20 @@
       align-items: center;
       gap: 8px;
     }
-
     .list-item:hover {
       background: #eaeef2;
     }
-
     .list-item.selected {
       background: #ddf4ff;
       color: var(--accent);
       font-weight: 500;
     }
-
     .empty-msg {
       color: var(--muted);
       font-size: 12.5px;
       padding: 20px 10px;
       text-align: center;
     }
-
     .progress-wrap {
       width: 100%;
       height: 12px;
@@ -210,7 +183,6 @@
       border-radius: 999px;
       overflow: hidden;
     }
-
     .progress-bar {
       height: 100%;
       width: 0%;
@@ -218,21 +190,18 @@
       transition: width 0.15s ease;
     }
 
-    .status {
-      font-size: 12.5px;
+   .status {
+    font-size: 12.5px;
       color: var(--muted);
       min-height: 18px;
     }
-
     .status.ok { color: var(--success); }
     .status.err { color: var(--danger); }
-
     .actions {
       display: flex;
       justify-content: flex-end;
       gap: 8px;
     }
-
     .fallback-box {
       display: none;
       padding: 10px 12px;
@@ -242,12 +211,10 @@
       font-size: 12.5px;
       line-height: 1.45;
     }
-
     .fallback-box a {
       color: var(--accent);
       font-weight: 600;
     }
-
     .note {
       font-size: 11.5px;
       color: var(--muted);
@@ -264,7 +231,7 @@
       <span class="badge">GitHub Pages</span>
     </div>
 
-    <div class="content">
+   <div class="content">
       <div>
         <label for="urlInput">URL del video o página web</label>
         <div class="row" style="margin-top: 6px;">
@@ -277,7 +244,7 @@
         </div>
       </div>
 
-      <div class="examples">
+   <div class="examples">
         <span>Probar con un enlace directo:</span>
         <button type="button" class="chip" data-url="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4">
           flower.mp4 (MDN)
@@ -286,8 +253,7 @@
           mov_bbb.mp4 (W3Schools)
         </button>
       </div>
-
-      <div>
+     <div>
         <label for="filenameInput">Nombre del archivo (opcional)</label>
         <div class="row" style="margin-top: 6px;">
           <input
@@ -297,14 +263,12 @@
           />
         </div>
       </div>
-
-      <div>
+     <div>
         <label>Videos detectados</label>
         <div class="listbox" id="listbox" style="margin-top: 6px;">
           <div class="empty-msg">Ingresa una URL y presiona "Analizar".</div>
         </div>
       </div>
-
       <div>
         <div class="progress-wrap">
           <div class="progress-bar" id="progressBar"></div>
@@ -314,7 +278,7 @@
         </div>
       </div>
 
-      <div class="fallback-box" id="fallbackBox">
+   <div class="fallback-box" id="fallbackBox">
         El navegador bloqueó la descarga directa por política <strong>CORS</strong> de ese servidor.
         Puedes intentar abrirlo y guardarlo manualmente (clic derecho &rarr; Guardar video como...):
         <div style="margin-top: 6px;">
@@ -322,12 +286,11 @@
         </div>
       </div>
 
-      <div class="actions">
+  <div class="actions">
         <button id="cancelBtn" class="danger" disabled>Cancelar</button>
         <button id="downloadBtn" class="primary" disabled>Descargar seleccionado</button>
       </div>
-
-      <div class="note">
+    <div class="note">
         <strong>Nota:</strong> Esta versión web funciona con enlaces directos a archivos
         (<code>.mp4</code>, <code>.webm</code>, <code>.mov</code>, <code>.ogv</code>) que permitan
         CORS. Para analizar el HTML de cualquier sitio web sin restricciones del navegador, usa el
